@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.partial.npz
+*.onnx
+*.pth
+*.tif
+*.log

@@ -1,0 +1,14 @@
+torch
+numpy
+zarr>=3
+numcodecs
+tifffile
+imagecodecs
+pillow
+einops
+timm
+huggingface_hub
+onnx
+# Windows GPU (AMD / Intel / NVIDIA through DirectX 12):
+onnxruntime-directml; sys_platform == "win32"
+onnxruntime; sys_platform != "win32"
